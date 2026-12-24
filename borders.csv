@@ -1,0 +1,13 @@
+{"countries": [{"country": "France", "borders": [
+                                                 {"city": "Brest", "borders": [{"city": "Paris"},
+                                                                               {"city": "Picardy"}, 
+                                                                               {"city": "Gascony"}]},
+                                                 {"city": "Paris", "borders": [{"city": ""}, 
+                                                                               {"city": ""}, 
+                                                                               {"city": ""}]},
+
+             {"city": "", "borders": [{"city": ""}, {"city": ""}, {"city": ""}]},
+
+            ]
+} 
+             

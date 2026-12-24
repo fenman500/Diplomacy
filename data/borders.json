@@ -1,0 +1,29 @@
+{"countries": [
+               {"country": "France", "cities": [
+                                                 {"city": "Brest", "borders": [{"city": "Paris"},
+                                                                               {"city": "Picardy"}, 
+                                                                               {"city": "Gascony"}]
+                                                     "is_supply_point": false },
+                                                 {"city": "Paris", "borders": [{"city": "Picardy"}, 
+                                                                               {"city": "Brest"}, 
+                                                                               {"city": "Gascony"},
+                                                                               {"city": "Burgundy"}]}
+                                                 {"city": "Picardy", "borders": [{"city": "Brest"}, 
+                                                                               {"city": "Belgium"}, 
+                                                                               {"city": "Paris"},
+                                                                               {"city": "Burgundy"}]}
+                                                 {"city": "Gascony", "borders": [{"city": "Paris"}, 
+                                                                               {"city": "Brest"}, 
+                                                                               {"city": "Burgundy"},
+                                                                               {"city": "Marseilles"}]}
+                                                 {"city": "Marseilles", "borders": [{"city": "Gascony"},
+                                                                                   {"city": "Burgundy" }]}]}
+               {"country": "Germany", "borders": [
+
+               ]}
+                                                
+
+
+            ]
+} 
+             
