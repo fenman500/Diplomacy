@@ -1,0 +1,4 @@
+{"countries": [{"id": 0, "name": "England", "color": "blue", "flag": "<path to flag image>"},
+               {"id": 1, "name": "France", "color": "white", "flag": ""},
+               {"id": 0, "name": "Germany", "color": "green", "flag": ""} 
+              ]}
